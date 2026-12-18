@@ -1,0 +1,80 @@
+/* Styles for the fictional defacement-style page. */
+.defaced-page,
+.defaced-page * {
+  box-sizing: border-box;
+}
+
+.defaced-page {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  margin: 0;
+  padding: 24px;
+  background: #000;
+  color: #fff;
+  font-family: "Courier New", Courier, monospace;
+  color-scheme: dark;
+}
+
+.defaced-container {
+  width: 100%;
+  min-height: 100%;
+  text-align: left;
+}
+
+.defaced-art {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  color: #fff;
+  background: #000;
+  white-space: pre;
+  text-align: left;
+  font-family: monospace;
+  font-size: clamp(3px, 0.72vw, 9px);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.defaced-footer {
+  width: 100%;
+  margin: 0 0 7px;
+  color: #fff;
+  text-align: left;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.defaced-heading {
+  margin-top: 35px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.defaced-footer a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.25s ease;
+}
+
+.defaced-footer a:hover {
+  opacity: 0.55;
+}
+
+@media (max-width: 600px) {
+  .defaced-page {
+    padding: 16px;
+  }
+
+  .defaced-art {
+    font-size: 3px;
+  }
+}
