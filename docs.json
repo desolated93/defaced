@@ -1,0 +1,290 @@
+{
+  "theme": "mint",
+  "name": "Comdesk ヘルプ",
+  "colors": {
+    "primary": "#00BCD4"
+  },
+  "logo": {
+    "light": "/logo.png",
+    "dark": "/logo.png"
+  },
+  "favicon": "/favicon.ico",
+  "thumbnails": {
+    "fonts": {
+      "family": "Noto Sans JP"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "ユーザーヘルプ",
+        "groups": [
+          {
+            "group": "ホーム",
+            "pages": [
+              "index",
+              "search"
+            ]
+          },
+          {
+            "group": "はじめてガイド",
+            "pages": [
+              "guide/index",
+              {
+                "group": "ユーザーガイド",
+                "pages": [
+                  "guide/user/12735918031513",
+                  "guide/user/app-direct-download",
+                  "guide/user/12744354427033",
+                  "guide/user/12745769763609",
+                  "guide/user/12750140603545",
+                  "guide/user/12750855872025",
+                  "guide/user/add-activity",
+                  "guide/user/12751011749529",
+                  "guide/user/12753517305753",
+                  "guide/user/12773908516505",
+                  "guide/user/12815344287769",
+                  "guide/user/13293513317401",
+                  "guide/user/13356116024601",
+                  "guide/user/13356462685337",
+                  "guide/user/13556859672217",
+                  "guide/user/13557435667993",
+                  "guide/user/32814562359449",
+                  "guide/user/mac-de",
+                  "guide/user/app-update",
+                  "guide/user/release-bell"
+                ]
+              },
+              {
+                "group": "推奨環境ガイド",
+                "pages": [
+                  "guide/env/13177022553241",
+                  "guide/env/14826252461721",
+                  "guide/env/18406808922649",
+                  "guide/env/23954722459545"
+                ]
+              },
+              {
+                "group": "管理者ガイド",
+                "pages": [
+                  "guide/admin/12736179273497",
+                  "guide/admin/12738156781721",
+                  "guide/admin/12740334296345",
+                  "guide/admin/12741114939545",
+                  "guide/admin/12743928066585",
+                  "guide/admin/12754662466073",
+                  "guide/admin/12755256165145",
+                  "guide/admin/12758876873241",
+                  "guide/admin/12777882592153",
+                  "guide/admin/12814709914777",
+                  "guide/admin/12907898836249",
+                  "guide/admin/13356730125337",
+                  "guide/admin/13357181138201",
+                  "guide/admin/13357753043097",
+                  "guide/admin/13896301861017",
+                  "guide/admin/14776227377433",
+                  "guide/admin/14779799780249",
+                  "guide/admin/14972981317785",
+                  "guide/admin/16562691982617",
+                  "guide/admin/17383778302105",
+                  "guide/admin/20057981460761",
+                  "guide/admin/21610979714073"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "機能一覧",
+            "pages": [
+              {
+                "group": "基本ガイド",
+                "pages": []
+              },
+              {
+                "group": "活用ガイド",
+                "pages": [
+                  "ja/features/advanced/deleted-contacts"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "トラブルシューティング",
+            "pages": [
+              "troubleshoot/index",
+              {
+                "group": "エラー",
+                "pages": [
+                  "troubleshoot/error/12714594027801",
+                  "troubleshoot/error/12746234437529",
+                  "troubleshoot/error/12752349997465",
+                  "troubleshoot/error/12753378290841",
+                  "troubleshoot/error/12759146997145",
+                  "troubleshoot/error/12884976793369",
+                  "troubleshoot/error/13247426326681",
+                  "troubleshoot/error/13251456522905",
+                  "troubleshoot/error/13317591236889",
+                  "troubleshoot/error/13420921169561",
+                  "troubleshoot/error/14497070753945",
+                  "troubleshoot/error/14868042438809",
+                  "troubleshoot/error/14873284280729",
+                  "troubleshoot/error/14937971613337",
+                  "troubleshoot/error/15131156225689",
+                  "troubleshoot/error/15324719452441",
+                  "troubleshoot/error/24655117919001",
+                  "troubleshoot/error/24656417938329",
+                  "troubleshoot/error/40012167463961",
+                  "troubleshoot/error/42611012166681"
+                ]
+              },
+              {
+                "group": "サポートへのお問い合わせ",
+                "pages": [
+                  "troubleshoot/support/12927370479257",
+                  "troubleshoot/support/12941407647001",
+                  "troubleshoot/support/14909482856473"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "ハードウェアについて",
+            "pages": [
+              "hardware/index",
+              {
+                "group": "貸出端末について",
+                "pages": [
+                  "hardware/device/12781943797273",
+                  "hardware/device/12783772852121",
+                  "hardware/device/12783813577113",
+                  "hardware/device/12785391736345",
+                  "hardware/device/14912837687321",
+                  "hardware/device/24496226652313",
+                  "hardware/device/24532190641305"
+                ]
+              },
+              {
+                "group": "各種ご依頼",
+                "pages": [
+                  "hardware/request/12716432501017",
+                  "hardware/request/12716442994713",
+                  "hardware/request/12716488998169",
+                  "hardware/request/12716510369177",
+                  "hardware/request/12824269643033",
+                  "hardware/request/12825710609945"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "リリースノート・お知らせ",
+            "pages": [
+              "release/index",
+              {
+                "group": "リリースノート",
+                "pages": [
+                  "release/notes/2026-12-09-release-notes",
+                  "release/notes/2026-11-26-release-notes",
+                  "release/notes/2026-11-11-release-notes",
+                  "release/notes/2026-09-30-release-notes",
+                  "release/notes/2026-09-09-release-notes",
+                  "release/notes/2026-08-27-release-notes",
+                  "release/notes/2026-08-12-release-notes",
+                  "release/notes/2026-07-29-release-notes",
+                  "release/notes/56339041242521",
+                  "release/notes/untitled-page",
+                  "release/notes/widsley-support-2025-12-22-16-45-17-00-comdesk-lead-cs-widsley-comdesk-lead",
+                  "release/notes/untitled-page-1",
+                  "release/notes/untitled-page-2"
+                ]
+              },
+              {
+                "group": "Widsley News",
+                "pages": [
+                  "release/news/2026-12-17-security-suspension-notice",
+                  "release/news/2026-12-07-appointment-kpi-status-date-change",
+                  "release/news/2026-11-19-security-suspension-notice",
+                  "release/notes/2026-12-23-appointment-kpi-status",
+                  "release/news/2026-11-10-security-suspension-notice",
+                  "release/news/2026-10-22-maintenance-extension",
+                  "release/news/2026-10-21-emergency-maintenance",
+                  "release/news/2026-10-20-ip-recording-incident",
+                  "release/news/2026-07-30-incident-notice",
+                  "release/news/2026-07-30-maintenance-notice",
+                  "release/news/2026-06-25-masterdata-search-incident-report",
+                  "release/news/13291087887001",
+                  "release/news/25038627282969",
+                  "release/news/41028124522649",
+                  "release/news/41282561428761",
+                  "release/news/42183815551769",
+                  "release/news/44994785538713",
+                  "release/news/49777910691609",
+                  "release/news/53393514630169"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "製品・プランについて",
+            "pages": [
+              "plan/index",
+              {
+                "group": "ご契約について",
+                "pages": [
+                  "plan/contract/13599353160089",
+                  "plan/contract/14499858965529",
+                  "plan/contract/14499993910425",
+                  "plan/contract/14613903837209",
+                  "plan/contract/14614549439897",
+                  "plan/contract/14614863335833",
+                  "plan/contract/14656797845145",
+                  "plan/contract/14661490212761",
+                  "plan/contract/14725147995801",
+                  "plan/contract/14725260004633",
+                  "plan/contract/14727329027865",
+                  "plan/contract/14874003961881",
+                  "plan/contract/14943281306009",
+                  "plan/contract/15078375756825"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer",
+        "groups": [
+          {
+            "group": "Webhook",
+            "pages": [
+              "developer/api/overview"
+            ]
+          },
+          {
+            "group": "Open API",
+            "pages": [
+              "developer/open-api/intro",
+              "developer/open-api/quickstart",
+              "developer/open-api/authentication",
+              "developer/open-api/rate",
+              "developer/open-api/file-3",
+              "developer/open-api/webhook",
+              {
+                "group": "API-Reference",
+                "pages": [
+                  "developer/open-api/api-reference/call",
+                  "developer/open-api/api-reference/customer",
+                  "developer/open-api/api-reference/report",
+                  "developer/open-api/api-reference/webhook-api",
+                  "developer/open-api/api-reference/ivr",
+                  "developer/open-api/api-reference/ai-spec"
+                ]
+              },
+              "developer/open-api/setting"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
